@@ -1,5 +1,5 @@
 {
   "name": "PWD-POLYGONE Environment",
-  "image": "://microsoft.com",
+  "image": "mcr.microsoft.com/devcontainers/universal:2",
   "postCreateCommand": "chmod +x /workspaces/PWD-POLYGONE/start-all.sh && echo \"alias TET='cd /workspaces/PWD-POLYGONE && ./start-all.sh'\" >> ~/.bashrc && echo \"alias TET-DOWN='cd /workspaces/PWD-POLYGONE && docker compose down -v && docker system prune -f'\" >> ~/.bashrc"
 }
