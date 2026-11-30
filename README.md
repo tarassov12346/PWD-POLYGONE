@@ -29,7 +29,7 @@ for play with docker and not only
 Если репозиторий ещё не склонирован на машину:
 
 ```bash
-git clone https://github.com
+git clone https://github.com/tarassov12346/PWD-POLYGONE
 cd PWD-POLYGONE
 chmod +x start-all.sh && ./start-all.sh
 ```
